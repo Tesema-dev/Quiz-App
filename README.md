@@ -4,7 +4,7 @@ A simple and interactive Quiz Application built using HTML, CSS, and JavaScript.
 
 ## 🌐 Live Demo
 
-[Click here to view the Quiz App](https://your-live-link.comhttps://tesema-dev.github.io/Quiz-App/)
+[Click here to view the Quiz App](https://tesema-dev.github.io/Quiz-App/)
 
 ## 🚀 Features
 - Multiple-choice questions.
